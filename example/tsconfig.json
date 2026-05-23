@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@rqdhw3n/react-access-control": ["../src/index.ts"],
+      "@rqdhw3n/react-access-control/router": ["../src/router/index.ts"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}
