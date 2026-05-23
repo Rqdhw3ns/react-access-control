@@ -1,6 +1,6 @@
 {
   "name": "@rqdhw3n/react-access-control",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Lightweight access control utilities for React apps with roles, permissions, hooks, and conditional rendering.",
   "license": "MIT",
   "main": "./dist/index.cjs",
